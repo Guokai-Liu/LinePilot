@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="500" viewBox="0 0 980 500" role="img" aria-label="LinePilot benchmark average weighted tardiness">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="50" y="28" font-family="Arial, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#1f2d34">LinePilot 合成对照实验｜平均加权总拖期（越低越好）</text>
+<text x="50" y="48" font-family="Arial, PingFang SC, sans-serif" font-size="11" fill="#6f7f86">单位：加权分钟 · 每场景 3 个固定种子 · 仅完整可行结果 · 时间窗：2027-03-01 08:00 (+08:00) 起 14 天</text>
+<line x1="50" y1="382.0" x2="950" y2="382.0" stroke="#e6eeec"/>
+<text x="42" y="386.0" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">0</text>
+<line x1="50" y1="302.0" x2="950" y2="302.0" stroke="#e6eeec"/>
+<text x="42" y="306.0" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">6569</text>
+<line x1="50" y1="222.0" x2="950" y2="222.0" stroke="#e6eeec"/>
+<text x="42" y="226.0" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">13138</text>
+<line x1="50" y1="142.0" x2="950" y2="142.0" stroke="#e6eeec"/>
+<text x="42" y="146.0" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">19706</text>
+<line x1="50" y1="62.0" x2="950" y2="62.0" stroke="#e6eeec"/>
+<text x="42" y="66.0" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">26275</text>
+<text x="162.5" y="406" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">正常</text>
+<rect x="82.5" y="348.8" width="34" height="33.2" rx="3" fill="#64748b"/>
+<text x="99.5" y="344.8" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">2722.7</text>
+<text x="99.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="124.5" y="348.8" width="34" height="33.2" rx="3" fill="#4a7fbd"/>
+<text x="141.5" y="344.8" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">2722.7</text>
+<text x="141.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="166.5" y="325.0" width="34" height="57.0" rx="3" fill="#2e8b83"/>
+<text x="183.5" y="321.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">4680.0</text>
+<text x="183.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="208.5" y="348.8" width="34" height="33.2" rx="3" fill="#c08b2f"/>
+<text x="225.5" y="344.8" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">2722.7</text>
+<text x="225.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<text x="387.5" y="406" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">急单</text>
+<rect x="307.5" y="344.4" width="34" height="37.6" rx="3" fill="#64748b"/>
+<text x="324.5" y="340.4" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">3085.0</text>
+<text x="324.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="349.5" y="344.4" width="34" height="37.6" rx="3" fill="#4a7fbd"/>
+<text x="366.5" y="340.4" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">3085.0</text>
+<text x="366.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="391.5" y="304.6" width="34" height="77.4" rx="3" fill="#2e8b83"/>
+<text x="408.5" y="300.6" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">6357.3</text>
+<text x="408.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="433.5" y="348.1" width="34" height="33.9" rx="3" fill="#c08b2f"/>
+<text x="450.5" y="344.1" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">2785.3</text>
+<text x="450.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<text x="612.5" y="406" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">停机</text>
+<rect x="532.5" y="331.4" width="34" height="50.6" rx="3" fill="#64748b"/>
+<text x="549.5" y="327.4" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">4152.7</text>
+<text x="549.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="574.5" y="331.4" width="34" height="50.6" rx="3" fill="#4a7fbd"/>
+<text x="591.5" y="327.4" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">4152.7</text>
+<text x="591.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="616.5" y="318.0" width="34" height="64.0" rx="3" fill="#2e8b83"/>
+<text x="633.5" y="314.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">5253.3</text>
+<text x="633.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="658.5" y="331.4" width="34" height="50.6" rx="3" fill="#c08b2f"/>
+<text x="675.5" y="327.4" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">4152.7</text>
+<text x="675.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<text x="837.5" y="406" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">来料延期</text>
+<rect x="757.5" y="262.0" width="34" height="120.0" rx="3" fill="#64748b"/>
+<text x="774.5" y="258.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">9852.7</text>
+<text x="774.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="799.5" y="262.0" width="34" height="120.0" rx="3" fill="#4a7fbd"/>
+<text x="816.5" y="258.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">9852.7</text>
+<text x="816.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="841.5" y="62.0" width="34" height="320.0" rx="3" fill="#2e8b83"/>
+<text x="858.5" y="58.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">26275.0</text>
+<text x="858.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="883.5" y="262.0" width="34" height="120.0" rx="3" fill="#c08b2f"/>
+<text x="900.5" y="258.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f2d34">9852.7</text>
+<text x="900.5" y="422" text-anchor="middle" font-family="Arial" font-size="9" fill="#6f7f86">n=3</text>
+<rect x="300" y="472" width="12" height="12" rx="2" fill="#64748b"/>
+<text x="318" y="483" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">FCFS</text>
+<rect x="455" y="472" width="12" height="12" rx="2" fill="#4a7fbd"/>
+<text x="473" y="483" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">EDD</text>
+<rect x="610" y="472" width="12" height="12" rx="2" fill="#2e8b83"/>
+<text x="628" y="483" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">SPT</text>
+<rect x="765" y="472" width="12" height="12" rx="2" fill="#c08b2f"/>
+<text x="783" y="483" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">CP-SAT</text>
+</svg>

@@ -1,0 +1,4 @@
+﻿job_id,queue_position,ready_min,duration_min,due_min,weight
+J1,1,0,120,240,1
+J2,2,0,60,120,4
+J3,3,0,60,300,1

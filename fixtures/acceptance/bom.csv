@@ -1,0 +1,7 @@
+﻿parent_id,child_id,qty_per,revision
+CTRL-A,MOD,1,R1
+CTRL-A,SHELL-A,1,R1
+CTRL-B,MOD,2,R1
+CTRL-B,SHELL-B,1,R1
+MOD,IC,2,R1
+MOD,PCB,1,R1

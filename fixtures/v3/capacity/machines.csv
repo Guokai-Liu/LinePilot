@@ -1,0 +1,6 @@
+id,name,work_center,speed_pct
+MOD-01,模组装配台 A,WC-MODULE,100
+ASSY-01,整机装配线 A,WC-ASSY,100
+ASSY-02,整机装配线 B（快线）,WC-ASSY,125
+TEST-01,系统测试台 A（瓶颈）,WC-TEST,100
+PACK-01,包装工位 A,WC-PACK,100

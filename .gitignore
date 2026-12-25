@@ -1,0 +1,19 @@
+# Local-only runtimes, dependencies and build outputs. Never checked in.
+.linepilot/
+frontend/node_modules/
+frontend/dist/
+backend/linepilot
+**/__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.pid
+.DS_Store
+agents/node_modules/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+.env.*

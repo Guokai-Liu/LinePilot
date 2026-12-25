@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430" role="img" aria-label="LinePilot benchmark average solve latency">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="50" y="28" font-family="Arial, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#1f2d34">平均求解耗时｜规则方法近似 0 ms，CP-SAT 有预算与证明成本（越低越快）</text>
+<text x="50" y="48" font-family="Arial, PingFang SC, sans-serif" font-size="11" fill="#6f7f86">单位：毫秒 · workers=1 · time_limit 固定 · 每场景 3 个固定种子</text>
+<line x1="50" y1="328.0" x2="950" y2="328.0" stroke="#e6eeec"/>
+<text x="42" y="332.0" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">0</text>
+<line x1="50" y1="260.5" x2="950" y2="260.5" stroke="#e6eeec"/>
+<text x="42" y="264.5" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">38</text>
+<line x1="50" y1="193.0" x2="950" y2="193.0" stroke="#e6eeec"/>
+<text x="42" y="197.0" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">76</text>
+<line x1="50" y1="125.5" x2="950" y2="125.5" stroke="#e6eeec"/>
+<text x="42" y="129.5" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">114</text>
+<line x1="50" y1="58.0" x2="950" y2="58.0" stroke="#e6eeec"/>
+<text x="42" y="62.0" text-anchor="end" font-family="Arial" font-size="10" fill="#7f9195">152</text>
+<text x="162.5" y="352" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">正常</text>
+<rect x="82.5" y="327.0" width="34" height="1.0" rx="3" fill="#64748b"/>
+<text x="99.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="124.5" y="327.0" width="34" height="1.0" rx="3" fill="#4a7fbd"/>
+<text x="141.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="166.5" y="327.0" width="34" height="1.0" rx="3" fill="#2e8b83"/>
+<text x="183.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="208.5" y="170.7" width="34" height="157.3" rx="3" fill="#c08b2f"/>
+<text x="225.5" y="166.7" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">88</text>
+<text x="387.5" y="352" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">急单</text>
+<rect x="307.5" y="326.2" width="34" height="1.8" rx="3" fill="#64748b"/>
+<text x="324.5" y="322.2" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">1</text>
+<rect x="349.5" y="326.8" width="34" height="1.2" rx="3" fill="#4a7fbd"/>
+<text x="366.5" y="322.8" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">1</text>
+<rect x="391.5" y="327.0" width="34" height="1.0" rx="3" fill="#2e8b83"/>
+<text x="408.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="433.5" y="58.0" width="34" height="270.0" rx="3" fill="#c08b2f"/>
+<text x="450.5" y="54.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">152</text>
+<text x="612.5" y="352" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">停机</text>
+<rect x="532.5" y="327.0" width="34" height="1.0" rx="3" fill="#64748b"/>
+<text x="549.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="574.5" y="327.0" width="34" height="1.0" rx="3" fill="#4a7fbd"/>
+<text x="591.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="616.5" y="327.0" width="34" height="1.0" rx="3" fill="#2e8b83"/>
+<text x="633.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="658.5" y="179.1" width="34" height="148.9" rx="3" fill="#c08b2f"/>
+<text x="675.5" y="175.1" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">84</text>
+<text x="837.5" y="352" text-anchor="middle" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">来料延期</text>
+<rect x="757.5" y="327.0" width="34" height="1.0" rx="3" fill="#64748b"/>
+<text x="774.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="799.5" y="327.0" width="34" height="1.0" rx="3" fill="#4a7fbd"/>
+<text x="816.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="841.5" y="327.0" width="34" height="1.0" rx="3" fill="#2e8b83"/>
+<text x="858.5" y="323.0" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">0</text>
+<rect x="883.5" y="138.1" width="34" height="189.9" rx="3" fill="#c08b2f"/>
+<text x="900.5" y="134.1" text-anchor="middle" font-family="Arial" font-size="9" fill="#1f2d34">107</text>
+<rect x="300" y="402" width="12" height="12" rx="2" fill="#64748b"/>
+<text x="318" y="413" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">FCFS</text>
+<rect x="455" y="402" width="12" height="12" rx="2" fill="#4a7fbd"/>
+<text x="473" y="413" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">EDD</text>
+<rect x="610" y="402" width="12" height="12" rx="2" fill="#2e8b83"/>
+<text x="628" y="413" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">SPT</text>
+<rect x="765" y="402" width="12" height="12" rx="2" fill="#c08b2f"/>
+<text x="783" y="413" font-family="Arial, PingFang SC, sans-serif" font-size="12" fill="#1f2d34">CP-SAT</text>
+</svg>

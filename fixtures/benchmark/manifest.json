@@ -1,0 +1,275 @@
+{
+  "protocol_version": 1,
+  "generated_at": "2026-12-24T17:44:48Z",
+  "description": "12 synthetic fixed-seed snapshots for paired scheduling benchmark; every scenario seed locks one shared task and verifies the lock is unchanged across the perturbation.",
+  "scenarios": [
+    "normal",
+    "urgent",
+    "downtime",
+    "material_delay"
+  ],
+  "snapshot_count": 12,
+  "snapshots": [
+    {
+      "instance_id": "bench-normal-seed1",
+      "scenario": "normal",
+      "scenario_label": "正常",
+      "seed": 1,
+      "file": "snapshots/normal-seed1.json",
+      "sha256": "64b873983f76ca83fbb75203560556f8fa2ea9f1d6af84026011055f16e5342d",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "b5be52e73b9e4ffa72c87bf8f6abb6e9b4c94be41f88133bd8c80641ffe7a348",
+      "locked_consistent": true,
+      "perturbation": {
+        "kind": "normal",
+        "tuned_due_min": {
+          "SO-2401": 3360,
+          "SO-2402": 4080
+        },
+        "weights": {
+          "SO-2401": 2,
+          "SO-2402": 3
+        }
+      },
+      "state_version": 10
+    },
+    {
+      "instance_id": "bench-normal-seed2",
+      "scenario": "normal",
+      "scenario_label": "正常",
+      "seed": 2,
+      "file": "snapshots/normal-seed2.json",
+      "sha256": "5ea1987d0157a01eca3d95348fcbb2f2e84cc9210c451891c853cb1a9a1f9710",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "7f1f836fddbe290078bc017aec8de57a8e2f1b3ac536a205c137d56bba1dbfbd",
+      "locked_consistent": true,
+      "perturbation": {
+        "kind": "normal",
+        "tuned_due_min": {
+          "SO-2401": 3000,
+          "SO-2402": 3600
+        },
+        "weights": {
+          "SO-2401": 2,
+          "SO-2402": 3
+        }
+      },
+      "state_version": 10
+    },
+    {
+      "instance_id": "bench-normal-seed3",
+      "scenario": "normal",
+      "scenario_label": "正常",
+      "seed": 3,
+      "file": "snapshots/normal-seed3.json",
+      "sha256": "354c43a411383c0d334a00e1ee77d07a07288e13cbe6a56a89e8fc1ae3fd6a2b",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "2f68460f103191d93273775f05c7a46c7cfe534d592fd34198d7abc5de28339b",
+      "locked_consistent": true,
+      "perturbation": {
+        "kind": "normal",
+        "tuned_due_min": {
+          "SO-2401": 3600,
+          "SO-2402": 4320
+        },
+        "weights": {
+          "SO-2401": 2,
+          "SO-2402": 3
+        }
+      },
+      "state_version": 10
+    },
+    {
+      "instance_id": "bench-urgent-seed1",
+      "scenario": "urgent",
+      "scenario_label": "急单",
+      "seed": 1,
+      "file": "snapshots/urgent-seed1.json",
+      "sha256": "93df3d099a1bd048e63369378ddb48dd25182fe43c7db52fffdd926df6045579",
+      "orders": 3,
+      "tasks": 15,
+      "locked_tasks": 1,
+      "locked_signature": "1506a78c67584d4023f6b805b91eea5a8f1fd22d0258de54354eb5d134d2c001",
+      "locked_consistent": true,
+      "perturbation": {
+        "due_at": "2027-03-05T04:00:00Z",
+        "item_id": "CTRL-A",
+        "kind": "urgent_order",
+        "order_id": "SO-BENCH-URG-1",
+        "priority_weight": 5,
+        "qty": 2
+      },
+      "state_version": 17
+    },
+    {
+      "instance_id": "bench-urgent-seed2",
+      "scenario": "urgent",
+      "scenario_label": "急单",
+      "seed": 2,
+      "file": "snapshots/urgent-seed2.json",
+      "sha256": "8b9bce5038df7387bf73cc59ac586c1ee335871f02931cdc0d8e874292945e9c",
+      "orders": 3,
+      "tasks": 15,
+      "locked_tasks": 1,
+      "locked_signature": "2078b122f341b403ded232c82629b1b49c2e96949f42667143b69d084e682492",
+      "locked_consistent": true,
+      "perturbation": {
+        "due_at": "2027-03-04T07:00:00Z",
+        "item_id": "CTRL-A",
+        "kind": "urgent_order",
+        "order_id": "SO-BENCH-URG-2",
+        "priority_weight": 6,
+        "qty": 3
+      },
+      "state_version": 17
+    },
+    {
+      "instance_id": "bench-urgent-seed3",
+      "scenario": "urgent",
+      "scenario_label": "急单",
+      "seed": 3,
+      "file": "snapshots/urgent-seed3.json",
+      "sha256": "926a31c5536494a57ead12d420f2958809cd8b0049fe60a898a1bbf9350219b6",
+      "orders": 3,
+      "tasks": 15,
+      "locked_tasks": 1,
+      "locked_signature": "c71cb8ecd8fd7caee8aa08d9efac14bd9d94a6d066c1b0c1fa5f13e26c60d7e3",
+      "locked_consistent": true,
+      "perturbation": {
+        "due_at": "2027-03-04T04:00:00Z",
+        "item_id": "CTRL-A",
+        "kind": "urgent_order",
+        "order_id": "SO-BENCH-URG-3",
+        "priority_weight": 7,
+        "qty": 4
+      },
+      "state_version": 17
+    },
+    {
+      "instance_id": "bench-downtime-seed1",
+      "scenario": "downtime",
+      "scenario_label": "停机",
+      "seed": 1,
+      "file": "snapshots/downtime-seed1.json",
+      "sha256": "a22e638c1a37df1fd313fba0330fe27c957fa953877ec9ddc12b235acf53a001",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "0a31cd3357cb6cdc901db5be2998fb0afb991c06d10ac846f955f0aff10a23f5",
+      "locked_consistent": true,
+      "perturbation": {
+        "end_at": "2027-03-03T04:00:00Z",
+        "kind": "downtime",
+        "machine_id": "TEST-01",
+        "start_at": "2027-03-03T02:00:00Z"
+      },
+      "state_version": 10
+    },
+    {
+      "instance_id": "bench-downtime-seed2",
+      "scenario": "downtime",
+      "scenario_label": "停机",
+      "seed": 2,
+      "file": "snapshots/downtime-seed2.json",
+      "sha256": "fe0cf586809a1462dc5f23f1f1975224640066a3c59fbcf4b976bdfdc44b6f52",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "8ddf16da90d1ae24e111ca1385e1d52a5ddc5baa1a8559dcc8d6ade9ea576737",
+      "locked_consistent": true,
+      "perturbation": {
+        "end_at": "2027-03-03T07:00:00Z",
+        "kind": "downtime",
+        "machine_id": "TEST-01",
+        "start_at": "2027-03-03T05:00:00Z"
+      },
+      "state_version": 10
+    },
+    {
+      "instance_id": "bench-downtime-seed3",
+      "scenario": "downtime",
+      "scenario_label": "停机",
+      "seed": 3,
+      "file": "snapshots/downtime-seed3.json",
+      "sha256": "151c38f2e942196bbabc8ce152316bfdc726fb2d49cefb6e0a7f93bde2d963f4",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "3e59718f8b7d6fd8515698a6ef3c0a4c591c2103e531f56319cc15356fd42743",
+      "locked_consistent": true,
+      "perturbation": {
+        "end_at": "2027-03-04T02:00:00Z",
+        "kind": "downtime",
+        "machine_id": "TEST-01",
+        "start_at": "2027-03-04T00:00:00Z"
+      },
+      "state_version": 10
+    },
+    {
+      "instance_id": "bench-material_delay-seed1",
+      "scenario": "material_delay",
+      "scenario_label": "来料延期",
+      "seed": 1,
+      "file": "snapshots/material_delay-seed1.json",
+      "sha256": "0f3c504864a95576bd78278cd96744aa76c12de5befacda6b71de4586842ae9a",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "a1da57c7aef61be1b759d1ef0d0e842e8ce10481796ef608bcaf105b3da92085",
+      "locked_consistent": true,
+      "perturbation": {
+        "kind": "material_delay",
+        "new_promised_at": "2027-03-04T08:00:00Z",
+        "old_promised_at": "2027-03-03T08:00:00Z",
+        "po_line_id": 3
+      },
+      "state_version": 10
+    },
+    {
+      "instance_id": "bench-material_delay-seed2",
+      "scenario": "material_delay",
+      "scenario_label": "来料延期",
+      "seed": 2,
+      "file": "snapshots/material_delay-seed2.json",
+      "sha256": "e4b911b9a25c0b457751e3f271cf2ddab36ee80642d4808057306f926f7b9959",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "08fd9ca3868efab7f3996edfe5f27c6a7692e349101076553129daef6acd6820",
+      "locked_consistent": true,
+      "perturbation": {
+        "kind": "material_delay",
+        "new_promised_at": "2027-03-05T08:00:00Z",
+        "old_promised_at": "2027-03-03T08:00:00Z",
+        "po_line_id": 3
+      },
+      "state_version": 10
+    },
+    {
+      "instance_id": "bench-material_delay-seed3",
+      "scenario": "material_delay",
+      "scenario_label": "来料延期",
+      "seed": 3,
+      "file": "snapshots/material_delay-seed3.json",
+      "sha256": "3f2f126fc904e3354fdd6f836d0dea5ba5a707e1ead4941c2c8622f1242ee4ee",
+      "orders": 2,
+      "tasks": 10,
+      "locked_tasks": 1,
+      "locked_signature": "5694ea9c044b0dea58fc1c39e2d3a2bbb8b29ce43274df3e6acf7d5d027f8fb1",
+      "locked_consistent": true,
+      "perturbation": {
+        "kind": "material_delay",
+        "new_promised_at": "2027-03-06T08:00:00Z",
+        "old_promised_at": "2027-03-03T08:00:00Z",
+        "po_line_id": 3
+      },
+      "state_version": 10
+    }
+  ]
+}

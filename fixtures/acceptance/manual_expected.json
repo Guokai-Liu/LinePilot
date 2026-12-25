@@ -1,0 +1,174 @@
+{
+  "mrp": {
+    "CTRL-A": {
+      "gross": 10,
+      "open_in": 0,
+      "missing_for_production": 10,
+      "net_plan": 10
+    },
+    "CTRL-B": {
+      "gross": 8,
+      "open_in": 0,
+      "missing_for_production": 8,
+      "net_plan": 8
+    },
+    "MOD": {
+      "gross": 26,
+      "open_in": 0,
+      "missing_for_production": 22,
+      "net_plan": 22
+    },
+    "IC": {
+      "gross": 44,
+      "open_in": 12,
+      "missing_for_production": 12,
+      "net_plan": 16
+    },
+    "PCB": {
+      "gross": 22,
+      "open_in": 0,
+      "missing_for_production": 0,
+      "net_plan": 0
+    },
+    "SHELL-A": {
+      "gross": 10,
+      "open_in": 0,
+      "missing_for_production": 0,
+      "net_plan": 0
+    },
+    "SHELL-B": {
+      "gross": 8,
+      "open_in": 0,
+      "missing_for_production": 0,
+      "net_plan": 0
+    }
+  },
+  "single_machine_all_orders": [
+    {
+      "order": "J1/J2/J3",
+      "intervals": [
+        [
+          "J1",
+          0,
+          120
+        ],
+        [
+          "J2",
+          150,
+          210
+        ],
+        [
+          "J3",
+          210,
+          270
+        ]
+      ],
+      "weighted_tardiness": 360
+    },
+    {
+      "order": "J1/J3/J2",
+      "intervals": [
+        [
+          "J1",
+          0,
+          120
+        ],
+        [
+          "J3",
+          150,
+          210
+        ],
+        [
+          "J2",
+          210,
+          270
+        ]
+      ],
+      "weighted_tardiness": 600
+    },
+    {
+      "order": "J2/J1/J3",
+      "intervals": [
+        [
+          "J2",
+          0,
+          60
+        ],
+        [
+          "J1",
+          150,
+          270
+        ],
+        [
+          "J3",
+          270,
+          330
+        ]
+      ],
+      "weighted_tardiness": 60
+    },
+    {
+      "order": "J2/J3/J1",
+      "intervals": [
+        [
+          "J2",
+          0,
+          60
+        ],
+        [
+          "J3",
+          60,
+          120
+        ],
+        [
+          "J1",
+          150,
+          270
+        ]
+      ],
+      "weighted_tardiness": 30
+    },
+    {
+      "order": "J3/J1/J2",
+      "intervals": [
+        [
+          "J3",
+          0,
+          60
+        ],
+        [
+          "J1",
+          150,
+          270
+        ],
+        [
+          "J2",
+          270,
+          330
+        ]
+      ],
+      "weighted_tardiness": 870
+    },
+    {
+      "order": "J3/J2/J1",
+      "intervals": [
+        [
+          "J3",
+          0,
+          60
+        ],
+        [
+          "J2",
+          60,
+          120
+        ],
+        [
+          "J1",
+          150,
+          270
+        ]
+      ],
+      "weighted_tardiness": 30
+    }
+  ]
+}

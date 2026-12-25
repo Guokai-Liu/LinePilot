@@ -1,0 +1,8 @@
+﻿item_id,name,make_buy,on_hand,safety_stock
+CTRL-A,标准控制器,make,0,0
+CTRL-B,双通道控制器,make,0,0
+MOD,控制模组,make,4,0
+IC,主控芯片,buy,20,4
+PCB,电路板,buy,22,0
+SHELL-A,标准外壳,buy,10,0
+SHELL-B,双通道外壳,buy,8,0

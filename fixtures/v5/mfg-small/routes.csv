@@ -1,0 +1,2 @@
+item_id,seq,name,work_center,setup_min,run_min_per_unit,revision
+A,10,装配,WC-1,10,5,R1

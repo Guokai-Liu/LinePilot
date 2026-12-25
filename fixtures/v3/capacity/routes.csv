@@ -1,0 +1,9 @@
+item_id,seq,name,work_center,setup_min,run_min_per_unit,revision
+MOD,10,模组装配,WC-MODULE,15,2,R1
+MOD,20,模组测试,WC-TEST,10,3,R1
+CTRL-A,10,整机装配,WC-ASSY,20,4,R1
+CTRL-A,20,系统测试,WC-TEST,15,5,R1
+CTRL-A,30,包装,WC-PACK,5,1,R1
+CTRL-B,10,整机装配,WC-ASSY,25,6,R1
+CTRL-B,20,系统测试,WC-TEST,20,8,R1
+CTRL-B,30,包装,WC-PACK,5,2,R1

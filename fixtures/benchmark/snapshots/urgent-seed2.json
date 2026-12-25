@@ -1,0 +1,1812 @@
+{
+  "protocol_version": 1,
+  "instance_id": "bench-urgent-seed2",
+  "name": "benchmark urgent seed 2",
+  "time_origin": "2027-03-01T00:00:00Z",
+  "business_time": "2027-03-01T00:00:00Z",
+  "timezone": "Asia/Shanghai",
+  "horizon_min": 20160,
+  "generated_at": "2026-12-24T17:44:39Z",
+  "state_version": 17,
+  "orders": [
+    {
+      "order_id": "SO-2401",
+      "customer": "星海装备（虚构）",
+      "due_min": 3000,
+      "weight": 3,
+      "terminal_task_ids": [
+        "WO-12241744-e74538:30"
+      ]
+    },
+    {
+      "order_id": "SO-2402",
+      "customer": "北辰自动化（虚构）",
+      "due_min": 3600,
+      "weight": 2,
+      "terminal_task_ids": [
+        "WO-12241744-768881:30"
+      ]
+    },
+    {
+      "order_id": "SO-BENCH-URG-2",
+      "customer": "Bench Urgent (fictional)",
+      "due_min": 4740,
+      "weight": 6,
+      "terminal_task_ids": [
+        "WO-12241744-d83d3b:30"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "ASSY-01",
+      "name": "整机装配线 A",
+      "work_center_id": "WC-ASSY",
+      "work_center_name": "整机装配",
+      "windows": [
+        [
+          0,
+          240
+        ],
+        [
+          300,
+          540
+        ],
+        [
+          1440,
+          1680
+        ],
+        [
+          1740,
+          1980
+        ],
+        [
+          2880,
+          3120
+        ],
+        [
+          3180,
+          3420
+        ],
+        [
+          4320,
+          4560
+        ],
+        [
+          4620,
+          4860
+        ],
+        [
+          5760,
+          6000
+        ],
+        [
+          6060,
+          6300
+        ],
+        [
+          10080,
+          10320
+        ],
+        [
+          10380,
+          10620
+        ],
+        [
+          11520,
+          11760
+        ],
+        [
+          11820,
+          12060
+        ],
+        [
+          12960,
+          13200
+        ],
+        [
+          13260,
+          13500
+        ],
+        [
+          14400,
+          14640
+        ],
+        [
+          14700,
+          14940
+        ],
+        [
+          15840,
+          16080
+        ],
+        [
+          16140,
+          16380
+        ]
+      ]
+    },
+    {
+      "id": "ASSY-02",
+      "name": "整机装配线 B（快线）",
+      "work_center_id": "WC-ASSY",
+      "work_center_name": "整机装配",
+      "windows": [
+        [
+          0,
+          240
+        ],
+        [
+          300,
+          540
+        ],
+        [
+          1440,
+          1680
+        ],
+        [
+          1740,
+          1980
+        ],
+        [
+          2880,
+          3120
+        ],
+        [
+          3180,
+          3420
+        ],
+        [
+          4320,
+          4560
+        ],
+        [
+          4620,
+          4860
+        ],
+        [
+          5760,
+          6000
+        ],
+        [
+          6060,
+          6300
+        ],
+        [
+          10080,
+          10320
+        ],
+        [
+          10380,
+          10620
+        ],
+        [
+          11520,
+          11760
+        ],
+        [
+          11820,
+          12060
+        ],
+        [
+          12960,
+          13200
+        ],
+        [
+          13260,
+          13500
+        ],
+        [
+          14400,
+          14640
+        ],
+        [
+          14700,
+          14940
+        ],
+        [
+          15840,
+          16080
+        ],
+        [
+          16140,
+          16380
+        ]
+      ]
+    },
+    {
+      "id": "MOD-01",
+      "name": "模组装配台 A",
+      "work_center_id": "WC-MODULE",
+      "work_center_name": "模组装配",
+      "windows": [
+        [
+          0,
+          240
+        ],
+        [
+          300,
+          540
+        ],
+        [
+          1440,
+          1680
+        ],
+        [
+          1740,
+          1980
+        ],
+        [
+          2880,
+          3120
+        ],
+        [
+          3180,
+          3420
+        ],
+        [
+          4320,
+          4560
+        ],
+        [
+          4620,
+          4860
+        ],
+        [
+          5760,
+          6000
+        ],
+        [
+          6060,
+          6300
+        ],
+        [
+          10080,
+          10320
+        ],
+        [
+          10380,
+          10620
+        ],
+        [
+          11520,
+          11760
+        ],
+        [
+          11820,
+          12060
+        ],
+        [
+          12960,
+          13200
+        ],
+        [
+          13260,
+          13500
+        ],
+        [
+          14400,
+          14640
+        ],
+        [
+          14700,
+          14940
+        ],
+        [
+          15840,
+          16080
+        ],
+        [
+          16140,
+          16380
+        ]
+      ]
+    },
+    {
+      "id": "PACK-01",
+      "name": "包装工位 A",
+      "work_center_id": "WC-PACK",
+      "work_center_name": "成品包装",
+      "windows": [
+        [
+          0,
+          240
+        ],
+        [
+          300,
+          540
+        ],
+        [
+          1440,
+          1680
+        ],
+        [
+          1740,
+          1980
+        ],
+        [
+          2880,
+          3120
+        ],
+        [
+          3180,
+          3420
+        ],
+        [
+          4320,
+          4560
+        ],
+        [
+          4620,
+          4860
+        ],
+        [
+          5760,
+          6000
+        ],
+        [
+          6060,
+          6300
+        ],
+        [
+          10080,
+          10320
+        ],
+        [
+          10380,
+          10620
+        ],
+        [
+          11520,
+          11760
+        ],
+        [
+          11820,
+          12060
+        ],
+        [
+          12960,
+          13200
+        ],
+        [
+          13260,
+          13500
+        ],
+        [
+          14400,
+          14640
+        ],
+        [
+          14700,
+          14940
+        ],
+        [
+          15840,
+          16080
+        ],
+        [
+          16140,
+          16380
+        ]
+      ]
+    },
+    {
+      "id": "TEST-01",
+      "name": "系统测试台 A（瓶颈）",
+      "work_center_id": "WC-TEST",
+      "work_center_name": "系统测试",
+      "windows": [
+        [
+          0,
+          240
+        ],
+        [
+          300,
+          540
+        ],
+        [
+          1440,
+          1680
+        ],
+        [
+          1740,
+          1980
+        ],
+        [
+          2880,
+          3120
+        ],
+        [
+          3180,
+          3420
+        ],
+        [
+          4320,
+          4560
+        ],
+        [
+          4620,
+          4860
+        ],
+        [
+          5760,
+          6000
+        ],
+        [
+          6060,
+          6300
+        ],
+        [
+          10080,
+          10320
+        ],
+        [
+          10380,
+          10620
+        ],
+        [
+          11520,
+          11760
+        ],
+        [
+          11820,
+          12060
+        ],
+        [
+          12960,
+          13200
+        ],
+        [
+          13260,
+          13500
+        ],
+        [
+          14400,
+          14640
+        ],
+        [
+          14700,
+          14940
+        ],
+        [
+          15840,
+          16080
+        ],
+        [
+          16140,
+          16380
+        ]
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "WO-12241744-e74538:10",
+      "work_order_id": "WO-12241744-e74538",
+      "order_id": "SO-2401",
+      "order_line_id": 1,
+      "item_id": "CTRL-A",
+      "item_name": "标准控制器",
+      "seq": 10,
+      "code": "10",
+      "name": "整机装配",
+      "work_center_id": "WC-ASSY",
+      "work_center_name": "整机装配",
+      "qty": 10,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "ASSY-01",
+        "ASSY-02"
+      ],
+      "durations": {
+        "ASSY-01": 60,
+        "ASSY-02": 52
+      },
+      "predecessors": [
+        "WO-12241744-3b89f3:20"
+      ],
+      "min_start": 0,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "due_min": 3000,
+      "weight": 3,
+      "queue_position": 1,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 4,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 6,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-3b89f3",
+          "label": "WO-12241744-3b89f3 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-A",
+          "qty": 10,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-e74538:20",
+      "work_order_id": "WO-12241744-e74538",
+      "order_id": "SO-2401",
+      "order_line_id": 1,
+      "item_id": "CTRL-A",
+      "item_name": "标准控制器",
+      "seq": 20,
+      "code": "20",
+      "name": "系统测试",
+      "work_center_id": "WC-TEST",
+      "work_center_name": "系统测试",
+      "qty": 10,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "TEST-01"
+      ],
+      "durations": {
+        "TEST-01": 65
+      },
+      "predecessors": [
+        "WO-12241744-e74538:10"
+      ],
+      "min_start": 0,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "due_min": 3000,
+      "weight": 3,
+      "queue_position": 1,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 4,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 6,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-3b89f3",
+          "label": "WO-12241744-3b89f3 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-A",
+          "qty": 10,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-e74538:30",
+      "work_order_id": "WO-12241744-e74538",
+      "order_id": "SO-2401",
+      "order_line_id": 1,
+      "item_id": "CTRL-A",
+      "item_name": "标准控制器",
+      "seq": 30,
+      "code": "30",
+      "name": "包装",
+      "work_center_id": "WC-PACK",
+      "work_center_name": "成品包装",
+      "qty": 10,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "PACK-01"
+      ],
+      "durations": {
+        "PACK-01": 15
+      },
+      "predecessors": [
+        "WO-12241744-e74538:20"
+      ],
+      "min_start": 0,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "due_min": 3000,
+      "weight": 3,
+      "queue_position": 1,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 4,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 6,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-3b89f3",
+          "label": "WO-12241744-3b89f3 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-A",
+          "qty": 10,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-768881:10",
+      "work_order_id": "WO-12241744-768881",
+      "order_id": "SO-2402",
+      "order_line_id": 2,
+      "item_id": "CTRL-B",
+      "item_name": "双通道控制器",
+      "seq": 10,
+      "code": "10",
+      "name": "整机装配",
+      "work_center_id": "WC-ASSY",
+      "work_center_name": "整机装配",
+      "qty": 8,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "ASSY-01",
+        "ASSY-02"
+      ],
+      "durations": {
+        "ASSY-01": 73,
+        "ASSY-02": 64
+      },
+      "predecessors": [
+        "WO-12241744-3b89f3:20",
+        "WO-12241744-a7a85a:20",
+        "WO-12241744-c4376a:20"
+      ],
+      "min_start": 0,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "due_min": 3600,
+      "weight": 2,
+      "queue_position": 2,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 10,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-3b89f3",
+          "label": "WO-12241744-3b89f3 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-a7a85a",
+          "label": "WO-12241744-a7a85a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-c4376a",
+          "label": "WO-12241744-c4376a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-B",
+          "qty": 8,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-768881:20",
+      "work_order_id": "WO-12241744-768881",
+      "order_id": "SO-2402",
+      "order_line_id": 2,
+      "item_id": "CTRL-B",
+      "item_name": "双通道控制器",
+      "seq": 20,
+      "code": "20",
+      "name": "系统测试",
+      "work_center_id": "WC-TEST",
+      "work_center_name": "系统测试",
+      "qty": 8,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "TEST-01"
+      ],
+      "durations": {
+        "TEST-01": 84
+      },
+      "predecessors": [
+        "WO-12241744-768881:10"
+      ],
+      "min_start": 0,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "due_min": 3600,
+      "weight": 2,
+      "queue_position": 2,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 10,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-3b89f3",
+          "label": "WO-12241744-3b89f3 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-a7a85a",
+          "label": "WO-12241744-a7a85a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-c4376a",
+          "label": "WO-12241744-c4376a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-B",
+          "qty": 8,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-768881:30",
+      "work_order_id": "WO-12241744-768881",
+      "order_id": "SO-2402",
+      "order_line_id": 2,
+      "item_id": "CTRL-B",
+      "item_name": "双通道控制器",
+      "seq": 30,
+      "code": "30",
+      "name": "包装",
+      "work_center_id": "WC-PACK",
+      "work_center_name": "成品包装",
+      "qty": 8,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "PACK-01"
+      ],
+      "durations": {
+        "PACK-01": 21
+      },
+      "predecessors": [
+        "WO-12241744-768881:20"
+      ],
+      "min_start": 0,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "due_min": 3600,
+      "weight": 2,
+      "queue_position": 2,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 10,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-3b89f3",
+          "label": "WO-12241744-3b89f3 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-a7a85a",
+          "label": "WO-12241744-a7a85a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-c4376a",
+          "label": "WO-12241744-c4376a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-B",
+          "qty": 8,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-c4376a:10",
+      "work_order_id": "WO-12241744-c4376a",
+      "order_id": "SO-2401",
+      "order_line_id": 1,
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "seq": 10,
+      "code": "10",
+      "name": "模组装配",
+      "work_center_id": "WC-MODULE",
+      "work_center_name": "模组装配",
+      "qty": 6,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "MOD-01"
+      ],
+      "durations": {
+        "MOD-01": 27
+      },
+      "predecessors": [],
+      "min_start": 0,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "due_min": 3000,
+      "weight": 3,
+      "queue_position": 3,
+      "locked": true,
+      "fixed_start": 0,
+      "fixed_end": 27,
+      "fixed_machine_id": "MOD-01",
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "IC",
+          "qty": 12,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "PCB",
+          "qty": 6,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-c4376a:20",
+      "work_order_id": "WO-12241744-c4376a",
+      "order_id": "SO-2401",
+      "order_line_id": 1,
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "seq": 20,
+      "code": "20",
+      "name": "模组测试",
+      "work_center_id": "WC-TEST",
+      "work_center_name": "系统测试",
+      "qty": 6,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "TEST-01"
+      ],
+      "durations": {
+        "TEST-01": 28
+      },
+      "predecessors": [
+        "WO-12241744-c4376a:10"
+      ],
+      "min_start": 0,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "due_min": 3000,
+      "weight": 3,
+      "queue_position": 3,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "IC",
+          "qty": 12,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "PCB",
+          "qty": 6,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-3b89f3:10",
+      "work_order_id": "WO-12241744-3b89f3",
+      "order_id": "SO-2402",
+      "order_line_id": 2,
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "seq": 10,
+      "code": "10",
+      "name": "模组装配",
+      "work_center_id": "WC-MODULE",
+      "work_center_name": "模组装配",
+      "qty": 16,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "MOD-01"
+      ],
+      "durations": {
+        "MOD-01": 47
+      },
+      "predecessors": [],
+      "min_start": 0,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "due_min": 3600,
+      "weight": 2,
+      "queue_position": 4,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "IC",
+          "qty": 8,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "IC",
+          "qty": 12,
+          "source_type": "purchase_order",
+          "source_id": "2",
+          "label": "PO-270228-01 / 行 1（确认在途）",
+          "available_at_min": 60
+        },
+        {
+          "item_id": "IC",
+          "qty": 12,
+          "source_type": "purchase_order",
+          "source_id": "3",
+          "label": "PO-12241744-550b2c / 行 1（确认在途）",
+          "available_at_min": 3360
+        },
+        {
+          "item_id": "PCB",
+          "qty": 16,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-3b89f3:20",
+      "work_order_id": "WO-12241744-3b89f3",
+      "order_id": "SO-2402",
+      "order_line_id": 2,
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "seq": 20,
+      "code": "20",
+      "name": "模组测试",
+      "work_center_id": "WC-TEST",
+      "work_center_name": "系统测试",
+      "qty": 16,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "TEST-01"
+      ],
+      "durations": {
+        "TEST-01": 58
+      },
+      "predecessors": [
+        "WO-12241744-3b89f3:10"
+      ],
+      "min_start": 0,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "due_min": 3600,
+      "weight": 2,
+      "queue_position": 4,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "IC",
+          "qty": 8,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "IC",
+          "qty": 12,
+          "source_type": "purchase_order",
+          "source_id": "2",
+          "label": "PO-270228-01 / 行 1（确认在途）",
+          "available_at_min": 60
+        },
+        {
+          "item_id": "IC",
+          "qty": 12,
+          "source_type": "purchase_order",
+          "source_id": "3",
+          "label": "PO-12241744-550b2c / 行 1（确认在途）",
+          "available_at_min": 3360
+        },
+        {
+          "item_id": "PCB",
+          "qty": 16,
+          "source_type": "on_hand",
+          "source_id": "on_hand",
+          "label": "现有可用库存",
+          "available_at_min": 0
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-d83d3b:10",
+      "work_order_id": "WO-12241744-d83d3b",
+      "order_id": "SO-BENCH-URG-2",
+      "order_line_id": 3,
+      "item_id": "CTRL-A",
+      "item_name": "标准控制器",
+      "seq": 10,
+      "code": "10",
+      "name": "整机装配",
+      "work_center_id": "WC-ASSY",
+      "work_center_name": "整机装配",
+      "qty": 3,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "ASSY-01",
+        "ASSY-02"
+      ],
+      "durations": {
+        "ASSY-01": 32,
+        "ASSY-02": 30
+      },
+      "predecessors": [
+        "WO-12241744-c4376a:20"
+      ],
+      "min_start": 0,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "due_min": 4740,
+      "weight": 6,
+      "queue_position": 5,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-c4376a",
+          "label": "WO-12241744-c4376a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-A",
+          "qty": 3,
+          "source_type": "purchase_order",
+          "source_id": "4",
+          "label": "PO-12241744-9d5cf4 / 行 1（确认在途）",
+          "available_at_min": 3360
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-d83d3b:20",
+      "work_order_id": "WO-12241744-d83d3b",
+      "order_id": "SO-BENCH-URG-2",
+      "order_line_id": 3,
+      "item_id": "CTRL-A",
+      "item_name": "标准控制器",
+      "seq": 20,
+      "code": "20",
+      "name": "系统测试",
+      "work_center_id": "WC-TEST",
+      "work_center_name": "系统测试",
+      "qty": 3,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "TEST-01"
+      ],
+      "durations": {
+        "TEST-01": 30
+      },
+      "predecessors": [
+        "WO-12241744-d83d3b:10"
+      ],
+      "min_start": 0,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "due_min": 4740,
+      "weight": 6,
+      "queue_position": 5,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-c4376a",
+          "label": "WO-12241744-c4376a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-A",
+          "qty": 3,
+          "source_type": "purchase_order",
+          "source_id": "4",
+          "label": "PO-12241744-9d5cf4 / 行 1（确认在途）",
+          "available_at_min": 3360
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-d83d3b:30",
+      "work_order_id": "WO-12241744-d83d3b",
+      "order_id": "SO-BENCH-URG-2",
+      "order_line_id": 3,
+      "item_id": "CTRL-A",
+      "item_name": "标准控制器",
+      "seq": 30,
+      "code": "30",
+      "name": "包装",
+      "work_center_id": "WC-PACK",
+      "work_center_name": "成品包装",
+      "qty": 3,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "PACK-01"
+      ],
+      "durations": {
+        "PACK-01": 8
+      },
+      "predecessors": [
+        "WO-12241744-d83d3b:20"
+      ],
+      "min_start": 0,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "due_min": 4740,
+      "weight": 6,
+      "queue_position": 5,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "MOD",
+          "qty": 3,
+          "source_type": "work_order_output",
+          "source_id": "WO-12241744-c4376a",
+          "label": "WO-12241744-c4376a 产出",
+          "available_at_min": 0
+        },
+        {
+          "item_id": "SHELL-A",
+          "qty": 3,
+          "source_type": "purchase_order",
+          "source_id": "4",
+          "label": "PO-12241744-9d5cf4 / 行 1（确认在途）",
+          "available_at_min": 3360
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-a7a85a:10",
+      "work_order_id": "WO-12241744-a7a85a",
+      "order_id": "SO-BENCH-URG-2",
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "seq": 10,
+      "code": "10",
+      "name": "模组装配",
+      "work_center_id": "WC-MODULE",
+      "work_center_name": "模组装配",
+      "qty": 3,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "MOD-01"
+      ],
+      "durations": {
+        "MOD-01": 21
+      },
+      "predecessors": [],
+      "min_start": 0,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "due_min": 4740,
+      "weight": 6,
+      "queue_position": 6,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "IC",
+          "qty": 4,
+          "source_type": "purchase_order",
+          "source_id": "3",
+          "label": "PO-12241744-550b2c / 行 1（确认在途）",
+          "available_at_min": 3360
+        },
+        {
+          "item_id": "IC",
+          "qty": 2,
+          "source_type": "purchase_order",
+          "source_id": "5",
+          "label": "PO-12241744-de7b46 / 行 1（确认在途）",
+          "available_at_min": 3360
+        },
+        {
+          "item_id": "PCB",
+          "qty": 3,
+          "source_type": "purchase_order",
+          "source_id": "6",
+          "label": "PO-12241744-4d4ccd / 行 1（确认在途）",
+          "available_at_min": 3360
+        }
+      ]
+    },
+    {
+      "task_id": "WO-12241744-a7a85a:20",
+      "work_order_id": "WO-12241744-a7a85a",
+      "order_id": "SO-BENCH-URG-2",
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "seq": 20,
+      "code": "20",
+      "name": "模组测试",
+      "work_center_id": "WC-TEST",
+      "work_center_name": "系统测试",
+      "qty": 3,
+      "completed_good": 0,
+      "scrap_qty": 0,
+      "candidates": [
+        "TEST-01"
+      ],
+      "durations": {
+        "TEST-01": 19
+      },
+      "predecessors": [
+        "WO-12241744-a7a85a:10"
+      ],
+      "min_start": 0,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "due_min": 4740,
+      "weight": 6,
+      "queue_position": 6,
+      "locked": false,
+      "status": "pending",
+      "material_sources": [
+        {
+          "item_id": "IC",
+          "qty": 4,
+          "source_type": "purchase_order",
+          "source_id": "3",
+          "label": "PO-12241744-550b2c / 行 1（确认在途）",
+          "available_at_min": 3360
+        },
+        {
+          "item_id": "IC",
+          "qty": 2,
+          "source_type": "purchase_order",
+          "source_id": "5",
+          "label": "PO-12241744-de7b46 / 行 1（确认在途）",
+          "available_at_min": 3360
+        },
+        {
+          "item_id": "PCB",
+          "qty": 3,
+          "source_type": "purchase_order",
+          "source_id": "6",
+          "label": "PO-12241744-4d4ccd / 行 1（确认在途）",
+          "available_at_min": 3360
+        }
+      ]
+    }
+  ],
+  "work_orders": [
+    {
+      "work_order_id": "WO-12241744-e74538",
+      "order_id": "SO-2401",
+      "item_id": "CTRL-A",
+      "item_name": "标准控制器",
+      "qty": 10,
+      "status": "released",
+      "queue_position": 1,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "materials": [
+        {
+          "item_id": "MOD",
+          "item_name": "控制模组",
+          "qty_required": 10,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 10,
+          "qty_short": 0,
+          "ready_min": 0,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "MOD",
+              "qty": 4,
+              "source_type": "on_hand",
+              "source_id": "on_hand",
+              "label": "现有可用库存",
+              "available_at_min": 0
+            },
+            {
+              "item_id": "MOD",
+              "qty": 6,
+              "source_type": "work_order_output",
+              "source_id": "WO-12241744-3b89f3",
+              "label": "WO-12241744-3b89f3 产出",
+              "available_at_min": 0
+            }
+          ]
+        },
+        {
+          "item_id": "SHELL-A",
+          "item_name": "标准外壳",
+          "qty_required": 10,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 10,
+          "qty_short": 0,
+          "ready_min": 0,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "SHELL-A",
+              "qty": 10,
+              "source_type": "on_hand",
+              "source_id": "on_hand",
+              "label": "现有可用库存",
+              "available_at_min": 0
+            }
+          ]
+        }
+      ],
+      "task_ids": [
+        "WO-12241744-e74538:10",
+        "WO-12241744-e74538:20",
+        "WO-12241744-e74538:30"
+      ]
+    },
+    {
+      "work_order_id": "WO-12241744-768881",
+      "order_id": "SO-2402",
+      "item_id": "CTRL-B",
+      "item_name": "双通道控制器",
+      "qty": 8,
+      "status": "released",
+      "queue_position": 2,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "materials": [
+        {
+          "item_id": "MOD",
+          "item_name": "控制模组",
+          "qty_required": 16,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 16,
+          "qty_short": 0,
+          "ready_min": 0,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "MOD",
+              "qty": 10,
+              "source_type": "work_order_output",
+              "source_id": "WO-12241744-3b89f3",
+              "label": "WO-12241744-3b89f3 产出",
+              "available_at_min": 0
+            },
+            {
+              "item_id": "MOD",
+              "qty": 3,
+              "source_type": "work_order_output",
+              "source_id": "WO-12241744-a7a85a",
+              "label": "WO-12241744-a7a85a 产出",
+              "available_at_min": 0
+            },
+            {
+              "item_id": "MOD",
+              "qty": 3,
+              "source_type": "work_order_output",
+              "source_id": "WO-12241744-c4376a",
+              "label": "WO-12241744-c4376a 产出",
+              "available_at_min": 0
+            }
+          ]
+        },
+        {
+          "item_id": "SHELL-B",
+          "item_name": "双通道外壳",
+          "qty_required": 8,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 8,
+          "qty_short": 0,
+          "ready_min": 0,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "SHELL-B",
+              "qty": 8,
+              "source_type": "on_hand",
+              "source_id": "on_hand",
+              "label": "现有可用库存",
+              "available_at_min": 0
+            }
+          ]
+        }
+      ],
+      "task_ids": [
+        "WO-12241744-768881:10",
+        "WO-12241744-768881:20",
+        "WO-12241744-768881:30"
+      ]
+    },
+    {
+      "work_order_id": "WO-12241744-c4376a",
+      "order_id": "SO-2401",
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "qty": 6,
+      "status": "released",
+      "queue_position": 3,
+      "material_ready_min": 0,
+      "material_blocked": false,
+      "materials": [
+        {
+          "item_id": "IC",
+          "item_name": "主控芯片",
+          "qty_required": 12,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 12,
+          "qty_short": 0,
+          "ready_min": 0,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "IC",
+              "qty": 12,
+              "source_type": "on_hand",
+              "source_id": "on_hand",
+              "label": "现有可用库存",
+              "available_at_min": 0
+            }
+          ]
+        },
+        {
+          "item_id": "PCB",
+          "item_name": "电路板",
+          "qty_required": 6,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 6,
+          "qty_short": 0,
+          "ready_min": 0,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "PCB",
+              "qty": 6,
+              "source_type": "on_hand",
+              "source_id": "on_hand",
+              "label": "现有可用库存",
+              "available_at_min": 0
+            }
+          ]
+        }
+      ],
+      "task_ids": [
+        "WO-12241744-c4376a:10",
+        "WO-12241744-c4376a:20"
+      ]
+    },
+    {
+      "work_order_id": "WO-12241744-3b89f3",
+      "order_id": "SO-2402",
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "qty": 16,
+      "status": "released",
+      "queue_position": 4,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "materials": [
+        {
+          "item_id": "IC",
+          "item_name": "主控芯片",
+          "qty_required": 32,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 32,
+          "qty_short": 0,
+          "ready_min": 3360,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "IC",
+              "qty": 8,
+              "source_type": "on_hand",
+              "source_id": "on_hand",
+              "label": "现有可用库存",
+              "available_at_min": 0
+            },
+            {
+              "item_id": "IC",
+              "qty": 12,
+              "source_type": "purchase_order",
+              "source_id": "2",
+              "label": "PO-270228-01 / 行 1（确认在途）",
+              "available_at_min": 60
+            },
+            {
+              "item_id": "IC",
+              "qty": 12,
+              "source_type": "purchase_order",
+              "source_id": "3",
+              "label": "PO-12241744-550b2c / 行 1（确认在途）",
+              "available_at_min": 3360
+            }
+          ]
+        },
+        {
+          "item_id": "PCB",
+          "item_name": "电路板",
+          "qty_required": 16,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 16,
+          "qty_short": 0,
+          "ready_min": 0,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "PCB",
+              "qty": 16,
+              "source_type": "on_hand",
+              "source_id": "on_hand",
+              "label": "现有可用库存",
+              "available_at_min": 0
+            }
+          ]
+        }
+      ],
+      "task_ids": [
+        "WO-12241744-3b89f3:10",
+        "WO-12241744-3b89f3:20"
+      ]
+    },
+    {
+      "work_order_id": "WO-12241744-d83d3b",
+      "order_id": "SO-BENCH-URG-2",
+      "item_id": "CTRL-A",
+      "item_name": "标准控制器",
+      "qty": 3,
+      "status": "planned",
+      "queue_position": 5,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "materials": [
+        {
+          "item_id": "MOD",
+          "item_name": "控制模组",
+          "qty_required": 3,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 3,
+          "qty_short": 0,
+          "ready_min": 0,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "MOD",
+              "qty": 3,
+              "source_type": "work_order_output",
+              "source_id": "WO-12241744-c4376a",
+              "label": "WO-12241744-c4376a 产出",
+              "available_at_min": 0
+            }
+          ]
+        },
+        {
+          "item_id": "SHELL-A",
+          "item_name": "标准外壳",
+          "qty_required": 3,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 3,
+          "qty_short": 0,
+          "ready_min": 3360,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "SHELL-A",
+              "qty": 3,
+              "source_type": "purchase_order",
+              "source_id": "4",
+              "label": "PO-12241744-9d5cf4 / 行 1（确认在途）",
+              "available_at_min": 3360
+            }
+          ]
+        }
+      ],
+      "task_ids": [
+        "WO-12241744-d83d3b:10",
+        "WO-12241744-d83d3b:20",
+        "WO-12241744-d83d3b:30"
+      ]
+    },
+    {
+      "work_order_id": "WO-12241744-a7a85a",
+      "order_id": "SO-BENCH-URG-2",
+      "item_id": "MOD",
+      "item_name": "控制模组",
+      "qty": 3,
+      "status": "planned",
+      "queue_position": 6,
+      "material_ready_min": 3360,
+      "material_blocked": false,
+      "materials": [
+        {
+          "item_id": "IC",
+          "item_name": "主控芯片",
+          "qty_required": 6,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 6,
+          "qty_short": 0,
+          "ready_min": 3360,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "IC",
+              "qty": 4,
+              "source_type": "purchase_order",
+              "source_id": "3",
+              "label": "PO-12241744-550b2c / 行 1（确认在途）",
+              "available_at_min": 3360
+            },
+            {
+              "item_id": "IC",
+              "qty": 2,
+              "source_type": "purchase_order",
+              "source_id": "5",
+              "label": "PO-12241744-de7b46 / 行 1（确认在途）",
+              "available_at_min": 3360
+            }
+          ]
+        },
+        {
+          "item_id": "PCB",
+          "item_name": "电路板",
+          "qty_required": 3,
+          "qty_issued": 0,
+          "qty_reserved": 0,
+          "qty_remaining": 3,
+          "qty_short": 0,
+          "ready_min": 3360,
+          "blocked": false,
+          "sources": [
+            {
+              "item_id": "PCB",
+              "qty": 3,
+              "source_type": "purchase_order",
+              "source_id": "6",
+              "label": "PO-12241744-4d4ccd / 行 1（确认在途）",
+              "available_at_min": 3360
+            }
+          ]
+        }
+      ],
+      "task_ids": [
+        "WO-12241744-a7a85a:10",
+        "WO-12241744-a7a85a:20"
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "id": "S1",
+      "name": "早班 08:00–12:00",
+      "start_min": 480,
+      "end_min": 720,
+      "weekdays": 31
+    },
+    {
+      "id": "S2",
+      "name": "午班 13:00–17:00",
+      "start_min": 780,
+      "end_min": 1020,
+      "weekdays": 31
+    }
+  ],
+  "meta": {
+    "benchmark": {
+      "perturbation": {
+        "due_at": "2027-03-04T07:00:00Z",
+        "item_id": "CTRL-A",
+        "kind": "urgent_order",
+        "order_id": "SO-BENCH-URG-2",
+        "priority_weight": 6,
+        "qty": 3
+      },
+      "scenario": "urgent",
+      "seed": 2
+    },
+    "excluded_orders": [],
+    "now_min": 0,
+    "source": "live business database; deterministic material allocation"
+  }
+}

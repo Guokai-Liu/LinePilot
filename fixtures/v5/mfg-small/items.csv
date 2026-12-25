@@ -1,0 +1,3 @@
+item_id,name,make_buy,on_hand,safety_stock
+A,装配件A,make,0,0
+R,原材料R,buy,0,0
